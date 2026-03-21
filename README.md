@@ -31,3 +31,5 @@ Simply run all the cells in order. The notebook provides examples for:
 
 *   `merchant_of_venice.jsonl`: A JSONL file containing the extracted data.
 *   `merchant_of_venice_visualization.html`: An interactive HTML file visualizing the extractions, which can be downloaded and viewed in a browser.
+
+Thank you for checking out!
